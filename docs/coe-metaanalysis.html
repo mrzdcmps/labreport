@@ -227,7 +227,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Last update: 19 November 2026</p>
+<p>Last update: 28 December 2026</p>
 <section id="aggregate-coe-p-value" class="level2">
 <h2 class="anchored" data-anchor-id="aggregate-coe-p-value">Aggregate CoE p-Value</h2>
 <p>Each condition has three change of evidence measures (Maximum BF, BF Energy and FFT Amplitude Sum), all computed on the same Bayes factor trajectory. Because they capture related aspects of that trajectory and are highly intercorrelated, the primary analysis combines them per condition into a single aggregate CoE p-value, the harmonic mean of the three component p-values (<a href="coe-measures.html#aggregate-coe-p-value">details</a>).</p>
@@ -260,15 +260,15 @@ Table&nbsp;1: Aggregate CoE p-values combined across conditions.
 <td style="text-align: left;">Experimental</td>
 <td style="text-align: center;">33</td>
 <td style="text-align: center;">7 (21%)</td>
-<td style="text-align: center;">χ²(41429) = 42174.7, p = .005</td>
-<td style="text-align: left;">χ²(66) = 119.6, p = &lt; .001</td>
+<td style="text-align: center;">χ²(41253) = 42050.0, p = .003</td>
+<td style="text-align: left;">χ²(66) = 119.8, p = &lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Control</td>
 <td style="text-align: center;">19</td>
 <td style="text-align: center;">1 (5%)</td>
-<td style="text-align: center;">χ²(27520) = 27234.6, p = .888</td>
-<td style="text-align: left;">χ²(38) = 36.2, p = .552</td>
+<td style="text-align: center;">χ²(27499) = 27277.3, p = .828</td>
+<td style="text-align: left;">χ²(38) = 36.5, p = .538</td>
 </tr>
 </tbody>
 </table>
@@ -347,17 +347,17 @@ Figure&nbsp;2: Aggregate CoE p-values of experimental and control conditions. Vi
 <tbody>
 <tr class="odd">
 <td>Mann-Whitney U (experimental &lt; control)</td>
-<td><em>W</em> = 170</td>
+<td><em>W</em> = 169</td>
 <td>.003</td>
 </tr>
 <tr class="even">
 <td>Permutation test, Fisher χ² difference (10,000 permutations)</td>
-<td>Δχ² = 83.4</td>
+<td>Δχ² = 83.3</td>
 <td>.007</td>
 </tr>
 </tbody>
 </table>
-<p>The median aggregate p-value is 0.241 in experimental and 0.611 in control conditions.</p>
+<p>The median aggregate p-value is 0.241 in experimental and 0.637 in control conditions.</p>
 </section>
 <section id="sensitivity-to-shared-participants" class="level2">
 <h2 class="anchored" data-anchor-id="sensitivity-to-shared-participants">Sensitivity to Shared Participants</h2>
@@ -390,15 +390,15 @@ Table&nbsp;2: Aggregate CoE p-values combined across conditions, one condition p
 <td style="text-align: left;">Experimental</td>
 <td style="text-align: center;">29</td>
 <td style="text-align: center;">7 (24%)</td>
-<td style="text-align: center;">χ²(38355) = 39004.1, p = .010</td>
-<td style="text-align: left;">χ²(58) = 107.3, p = &lt; .001</td>
+<td style="text-align: center;">χ²(38193) = 38893.8, p = .006</td>
+<td style="text-align: left;">χ²(58) = 107.6, p = &lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Control</td>
 <td style="text-align: center;">15</td>
 <td style="text-align: center;">1 (7%)</td>
-<td style="text-align: center;">χ²(23407) = 23004.9, p = .969</td>
-<td style="text-align: left;">χ²(30) = 24.6, p = .744</td>
+<td style="text-align: center;">χ²(23400) = 23059.1, p = .943</td>
+<td style="text-align: left;">χ²(30) = 24.7, p = .741</td>
 </tr>
 </tbody>
 </table>
@@ -457,38 +457,38 @@ Table&nbsp;3: Component p-values combined across conditions (inverse chi-square 
 <tr class="odd">
 <td style="text-align: left;">Maximum BF</td>
 <td style="text-align: left;">Experimental</td>
-<td style="text-align: center;">χ²(41429) = 41257.5, p = .724</td>
+<td style="text-align: center;">χ²(41253) = 41080.0, p = .726</td>
 <td style="text-align: center;">χ²(66) = 113.9, p = &lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">BF Energy</td>
 <td style="text-align: left;">Experimental</td>
-<td style="text-align: center;">χ²(41429) = 42087.0, p = .011</td>
-<td style="text-align: center;">χ²(66) = 120.8, p = &lt; .001</td>
+<td style="text-align: center;">χ²(41253) = 41994.7, p = .005</td>
+<td style="text-align: center;">χ²(66) = 121.2, p = &lt; .001</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">FFT Amplitude Sum</td>
 <td style="text-align: left;">Experimental</td>
-<td style="text-align: center;">χ²(41429) = 41929.6, p = .041</td>
-<td style="text-align: center;">χ²(66) = 118.9, p = &lt; .001</td>
+<td style="text-align: center;">χ²(41253) = 41783.8, p = .033</td>
+<td style="text-align: center;">χ²(66) = 119.1, p = &lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Maximum BF</td>
 <td style="text-align: left;">Control</td>
-<td style="text-align: center;">χ²(27520) = 18418.8, p = 1.000</td>
-<td style="text-align: center;">χ²(38) = 38.0, p = .467</td>
+<td style="text-align: center;">χ²(27499) = 18405.8, p = 1.000</td>
+<td style="text-align: center;">χ²(38) = 38.7, p = .438</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">BF Energy</td>
 <td style="text-align: left;">Control</td>
-<td style="text-align: center;">χ²(27520) = 27066.7, p = .974</td>
-<td style="text-align: center;">χ²(38) = 31.1, p = .777</td>
+<td style="text-align: center;">χ²(27499) = 27138.5, p = .938</td>
+<td style="text-align: center;">χ²(38) = 31.5, p = .763</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">FFT Amplitude Sum</td>
 <td style="text-align: left;">Control</td>
-<td style="text-align: center;">χ²(27520) = 27022.8, p = .983</td>
-<td style="text-align: center;">χ²(38) = 35.5, p = .585</td>
+<td style="text-align: center;">χ²(27499) = 26985.7, p = .986</td>
+<td style="text-align: center;">χ²(38) = 35.6, p = .582</td>
 </tr>
 </tbody>
 </table>
@@ -725,7 +725,7 @@ Table&nbsp;4: Aggregate and component CoE p-values per condition.
 <tr class="even">
 <td style="text-align: left;">Psyscanner Style 1 Exp</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">1400</td>
+<td style="text-align: right;">1393</td>
 <td style="text-align: right;">0.024</td>
 <td style="text-align: right;">0.041</td>
 <td style="text-align: right;">0.017</td>
@@ -735,51 +735,51 @@ Table&nbsp;4: Aggregate and component CoE p-values per condition.
 <tr class="odd">
 <td style="text-align: left;">Psyscanner Style 1 Con</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">1003</td>
-<td style="text-align: right;">0.611</td>
+<td style="text-align: right;">996</td>
+<td style="text-align: right;">0.637</td>
 <td style="text-align: right;">0.735</td>
-<td style="text-align: right;">0.449</td>
-<td style="text-align: right;">0.755</td>
+<td style="text-align: right;">0.497</td>
+<td style="text-align: right;">0.749</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Psyscanner Style 2 Exp</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">1308</td>
-<td style="text-align: right;">0.205</td>
+<td style="text-align: right;">1301</td>
+<td style="text-align: right;">0.206</td>
 <td style="text-align: right;">0.234</td>
-<td style="text-align: right;">0.185</td>
+<td style="text-align: right;">0.188</td>
 <td style="text-align: right;">0.202</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Psyscanner Style 2 Con</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">1095</td>
+<td style="text-align: right;">1088</td>
+<td style="text-align: right;">0.051</td>
+<td style="text-align: right;">0.063</td>
+<td style="text-align: right;">0.039</td>
 <td style="text-align: right;">0.058</td>
-<td style="text-align: right;">0.087</td>
-<td style="text-align: right;">0.042</td>
-<td style="text-align: right;">0.060</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Psyscanner Style 3 Exp</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">1462</td>
-<td style="text-align: right;">0.275</td>
-<td style="text-align: right;">0.341</td>
-<td style="text-align: right;">0.241</td>
+<td style="text-align: right;">1455</td>
+<td style="text-align: right;">0.276</td>
+<td style="text-align: right;">0.340</td>
+<td style="text-align: right;">0.243</td>
 <td style="text-align: right;">0.261</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Psyscanner Style 3 Con</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">941</td>
-<td style="text-align: right;">0.287</td>
+<td style="text-align: right;">934</td>
+<td style="text-align: right;">0.288</td>
 <td style="text-align: right;">0.181</td>
-<td style="text-align: right;">0.637</td>
-<td style="text-align: right;">0.298</td>
+<td style="text-align: right;">0.644</td>
+<td style="text-align: right;">0.300</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="even">
@@ -836,20 +836,20 @@ Table&nbsp;4: Aggregate and component CoE p-values per condition.
 <td style="text-align: left;">Priming 3 Exp</td>
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: right;">6099</td>
-<td style="text-align: right;">0.850</td>
+<td style="text-align: right;">0.693</td>
 <td style="text-align: right;">0.868</td>
-<td style="text-align: right;">0.827</td>
-<td style="text-align: right;">0.855</td>
+<td style="text-align: right;">0.532</td>
+<td style="text-align: right;">0.772</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Priming 3 Con</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">6099</td>
-<td style="text-align: right;">0.971</td>
+<td style="text-align: right;">0.902</td>
 <td style="text-align: right;">1.000</td>
-<td style="text-align: right;">0.949</td>
-<td style="text-align: right;">0.964</td>
+<td style="text-align: right;">0.770</td>
+<td style="text-align: right;">0.975</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="odd">
@@ -1005,11 +1005,11 @@ Table&nbsp;4: Aggregate and component CoE p-values per condition.
 <tr class="even">
 <td style="text-align: left;">Stories</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">766</td>
-<td style="text-align: right;">0.186</td>
-<td style="text-align: right;">0.305</td>
-<td style="text-align: right;">0.129</td>
-<td style="text-align: right;">0.195</td>
+<td style="text-align: right;">611</td>
+<td style="text-align: right;">0.202</td>
+<td style="text-align: right;">0.296</td>
+<td style="text-align: right;">0.159</td>
+<td style="text-align: right;">0.194</td>
 <td style="text-align: left;">greater</td>
 </tr>
 <tr class="odd">
